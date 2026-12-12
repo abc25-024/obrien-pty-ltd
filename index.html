@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O'brien (PTY) Ltd | Clothing Advertising</title>
+
+  <style>
+    /* ---------- Basic reset ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: #ffd9d9;   /* light red */
+      color: #3b1a1a;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* ---------- Header ---------- */
+    header {
+      background-color: #8b1e2d;
+      color: #ffffff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #ffffff;
+      font-size: 1rem;
+      padding-bottom: 4px;
+      border-bottom: 2px solid transparent;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      border-bottom-color: #ffd9d9;
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      text-align: center;
+      padding: 90px 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .hero h2 {
+      font-size: 2.6rem;
+      color: #8b1e2d;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #8b1e2d;
+      color: #ffffff;
+      padding: 12px 28px;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+
+    .btn:hover,
+    .btn:focus {
+      background-color: #6a1521;
+    }
+
+    /* ---------- Services ---------- */
+    .services {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 20px 70px;
+    }
+
+    .services h2 {
+      text-align: center;
+      color: #8b1e2d;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    .service-list {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .service {
+      flex: 1 1 250px;
+      background-color: #fff1f1;
+      border-left: 5px solid #8b1e2d;
+      padding: 24px;
+    }
+
+    .service h3 {
+      margin-bottom: 8px;
+      color: #8b1e2d;
+    }
+
+    .service a {
+      display: inline-block;
+      margin-top: 12px;
+      color: #8b1e2d;
+      font-weight: bold;
+    }
+
+    .service a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      background-color: #8b1e2d;
+      color: #ffffff;
+      padding: 30px 40px;
+      text-align: center;
+    }
+
+    footer ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    footer a {
+      color: #ffd9d9;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+
+    /* ---------- Small screens ---------- */
+    @media (max-width: 600px) {
+      header {
+        padding: 16px 20px;
+        justify-content: center;
+        text-align: center;
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>O'brien (PTY) Ltd</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="home">
+
+    <section class="hero">
+      <h2>We put your clothing brand in front of the right people</h2>
+      <p>O'brien (PTY) Ltd designs and runs advertising campaigns for clothing shops, designers and fashion labels.</p>
+      <a href="#contact" class="btn">Get a free quote</a>
+    </section>
+
+    <section class="services" id="services">
+      <h2>What we do</h2>
+      <div class="service-list">
+
+        <div class="service">
+          <h3>Billboard and print ads</h3>
+          <p>Eye-catching posters, flyers and billboards that make your latest collection stand out.</p>
+          <a href="#print-ads">Learn more</a>
+        </div>
+
+        <div class="service">
+          <h3>Social media campaigns</h3>
+          <p>Photos, videos and posts that grow your followers and bring customers to your store.</p>
+          <a href="#social-media">Learn more</a>
+        </div>
+
+        <div class="service">
+          <h3>Fashion shoots</h3>
+          <p>Professional photography and models to show your clothes at their best.</p>

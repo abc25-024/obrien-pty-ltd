@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | O'Brien (PTY) Ltd</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: #1a1a1a;
+      color: #f5e9e9;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* ---------- Header ---------- */
+    header {
+      background-color: #8b1e2d;
+      color: #ffffff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #ffffff;
+      font-size: 1rem;
+      padding-bottom: 4px;
+      border-bottom: 2px solid transparent;
+    }
+
+    nav a:hover,
+    nav a:focus,
+    nav a.active {
+      border-bottom-color: #ffd9d9;
+    }
+
+    /* ---------- Banner with your photo ---------- */
+    .banner {
+      height: 60vh;
+      min-height: 280px;
+      background: url("images/background.jpg") center / cover no-repeat;
+    }
+
+    /* ---------- About text ---------- */
+    .about {
+      padding: 60px 20px 80px;
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.82), rgba(0, 0, 0, 0.82)),
+        url("images/background.jpg") center / cover no-repeat;
+    }
+
+    .about-content {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .about h2 {
+      font-size: 2.4rem;
+      color: #f5e642;            /* yellow from your logo */
+      margin-bottom: 24px;
+    }
+
+    .about h3 {
+      font-size: 1.5rem;
+      color: #ff8a8a;            /* light red */
+      margin: 30px 0 12px;
+    }
+
+    .about p {
+      font-size: 1.15rem;
+      line-height: 1.8;
+      margin-bottom: 18px;
+    }
+
+    .about ul {
+      padding-left: 24px;
+      font-size: 1.15rem;
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    .about li {
+      margin-bottom: 6px;
+    }
+
+    .about li::marker {
+      color: #f5e642;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #c62828;
+      color: #ffffff;
+      padding: 12px 28px;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+
+    .btn:hover,
+    .btn:focus {
+      background-color: #8b1e2d;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      background-color: #8b1e2d;
+      color: #ffffff;
+      padding: 30px 40px;
+      text-align: center;
+    }
+
+    footer ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    footer a {
+      color: #ffd9d9;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+
+    /* ---------- Tablets ---------- */
+    @media (max-width: 992px) {
+      header {
+        padding: 18px 30px;
+      }
+
+      .about h2 {
+        font-size: 2.1rem;
+      }
+    }
+
+    /* ---------- Phones ---------- */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+        padding: 16px 20px;
+      }
+
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .banner {
+        height: 40vh;
+      }
+
+      .about {
+        padding: 40px 16px 60px;
+      }
+
+      .about h2 {
+        font-size: 1.8rem;
+      }
+
+      .about p,
+      .about ul {
+        font-size: 1.05rem;
+      }
+
+      footer {
+        padding: 24px 16px;
+      }
+
+      footer ul {
+        flex-direction: column;
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>O'Brien (PTY) Ltd</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#" class="active">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== BANNER (your photo) ===== -->
+  <div class="banner" role="img" aria-label="O'Brien Proprietary Limited - Way to go, Branding"></div>
+
+  <!-- ===== ABOUT US ===== -->
+  <main class="about">
+    <div class="about-content">
+
+      <h2>About Us</h2>
+
+      <p>O'Brien Proprietary Limited is a branding company that helps you put your name, your message and your style on clothing. Whether you are a business, a school, a team or an individual, we help you stand out. Our motto, "Way to go – Branding", says it all.</p>
+
+      <p>Everything we do starts with your choice. You tell us what you want, whether it is a design, a colour, a logo or a slogan, and we order the garments and brand them exactly the way you asked.</p>
+
+      <p>We also sell clothing and branded items. If you do not have a design in mind, you can browse what we have and pick something that suits you.</p>
+
+      <p>Whether you need clothes for your business, your team, an event or just for yourself, we listen first, advise where we can and deliver branding that looks the way you imagined.</p>
+
+      <h3>What we offer</h3>
+      <ul>
+        <li>Branding done to your choice</li>
+        <li>Garments ordered the way you want them</li>
+        <li>Ready-made clothing and items to buy</li>
+      </ul>
+
+      <p>Ready to start? Tell us what you have in mind and we will take it from there.</p>
+
+      <a href="contact.html" class="btn">Contact us</a>
+
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <p>&copy; 2026 O'Brien (PTY) Ltd. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
